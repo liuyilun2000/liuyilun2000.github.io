@@ -19,8 +19,9 @@
   translate('.sidebar-info h4', '刘逸伦');
   translate('.sidebar-line:first-of-type > span', 'Yilun Liu');
   translate('.section-title', ['最新动态', '代表性学术成果', '近期工作', '教育背景', '科研与计算资源资助', '学术服务']);
-  translate('.news-list time', ['2026.10', '2026.09', '2026.08', '2026.06', '2026.04', '2026.03']);
+  translate('.news-list time', ['2026.11', '2026.10', '2026.09', '2026.08', '2026.06', '2026.04', '2026.03']);
   translate('.news-text', [
+    '在<a href="https://sfl.sjtu.edu.cn/post/6950" target="_blank" rel="noopener">上海交通大学外国语学院</a>语言智能兴趣小组作受邀报告《LLMs and Agents: Looking Within, Evolving Beyond》（<a href="https://mp.weixin.qq.com/s/AclBWbus1IKCVKKalW3--A" target="_blank" rel="noopener">活动回顾</a>）。',
     '在 <a href="http://ccbr99.cn/" target="_blank" rel="noopener">CCBR 2026 博士生论坛</a>作受邀报告《通过递归自我提升构建代码智能体》。',
     '在匈牙利布达佩斯举行的 EMNLP 2026 上介绍 <a href="https://aclanthology.org/2026.emnlp-main.579/" target="_blank" rel="noopener">Routing-Free MoE</a>。',
     '在 <a href="https://nice-intl.github.io/" target="_blank" rel="noopener">NICE Seminar #198</a> 作报告《<a href="https://www.bilibili.com/video/BV1p3YJ6VEBb/" target="_blank" rel="noopener">孟德尔-哥德尔机器</a>》。',
@@ -144,6 +145,7 @@
   translate('.skill-category > strong', ['评议', '受邀报告']);
   translate('.skill-category > span', "ICLR'25, COLM'25, IC2S2'25, ICLR'26, COLM'26, ICLR'27, WWW'27, ACL Rolling Review (ARR)");
   translate('.talk-list li', [
+    '《LLMs and Agents: Looking Within, Evolving Beyond》，<a href="https://sfl.sjtu.edu.cn/post/6950" target="_blank" rel="noopener">上海交通大学外国语学院</a>语言智能兴趣小组',
     '通过递归自我提升构建代码智能体，<a href="http://ccbr99.cn/" target="_blank" rel="noopener">CCBR 2026 博士生论坛</a>，中国西安',
     '<a href="https://www.bilibili.com/video/BV1p3YJ6VEBb/" target="_blank" rel="noopener">孟德尔-哥德尔机器</a>，<a href="https://nice-intl.github.io/" target="_blank" rel="noopener">NICE Seminar #198</a>'
   ]);
